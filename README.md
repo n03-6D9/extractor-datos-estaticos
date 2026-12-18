@@ -6,7 +6,6 @@ Script de automatización en Python que extrae información de productos (títul
 ## Resultado Final (Vista previa en Excel)
 <img width="717" height="785" alt="extracción-catalago" src="https://github.com/user-attachments/assets/5a67754b-1e74-465d-a3cd-41c6343c9aec" />
 
-*(Reemplaza el enlace de arriba arrastrando tu captura de pantalla directamente al editor de GitHub)*
 
 ## ¿Qué problema resuelve?
 Ideal para tiendas online y equipos de ventas que necesitan monitorear precios o disponibilidad de la competencia sin copiar y pegar datos manualmente.
