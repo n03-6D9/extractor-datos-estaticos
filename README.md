@@ -4,7 +4,7 @@
 Script de automatización en Python que extrae información de productos (título, precio, disponibilidad y calificación) a través de múltiples páginas de un catálogo web y genera un reporte limpio listo para usar en Excel.
 
 ## Resultado Final (Vista previa en Excel)
-![Vista previa del reporte en Excel](extraccion-catalogo.png)
+<img width="717" height="785" alt="extracción-catalago" src="https://github.com/user-attachments/assets/5a67754b-1e74-465d-a3cd-41c6343c9aec" />
 
 *(Reemplaza el enlace de arriba arrastrando tu captura de pantalla directamente al editor de GitHub)*
 
