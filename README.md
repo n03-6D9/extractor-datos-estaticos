@@ -18,4 +18,4 @@ Ideal para tiendas online y equipos de ventas que necesitan monitorear precios o
 
 ## Tecnologías utilizadas
 * **Python** (`requests` y `BeautifulSoup4` para la extracción)
-* **Pandas** (limpieza de datos, manejo de duplicados y exportación a `.xlsx`)<img width="980" height="748" alt="resultado-extraccion" src="https://github.com/user-attachments/assets/8dbd6f29-38c0-4265-84ae-108e3120e28b" />
+* **Pandas** (limpieza de datos, manejo de duplicados y exportación a `.xlsx`)
