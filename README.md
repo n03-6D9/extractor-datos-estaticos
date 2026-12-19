@@ -1,4 +1,3 @@
-# ecommerce-price-scraper
 # Monitor de Precios y Stock E-commerce
 
 Script de automatización en Python que extrae información de productos (título, precio, disponibilidad y calificación) a través de múltiples páginas de un catálogo web y genera un reporte limpio listo para usar en Excel.
